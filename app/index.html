@@ -1413,7 +1413,7 @@ dialog::backdrop{background:rgba(14,41,49,.6)}
           <li><b>النص:</b> «كبّر الخط»، «حجم الخط 14»، «تباعد الأسطر أكبر»، «هوامش أصغر»، «ضبط النص»، «بدون ضبط»</li>
           <li><b>اللون:</b> أزرق، أخضر داكن، أحمر، عنابي، أسود، كحلي، ذهبي، بنفسجي، رمادي، فيروزي، بني، برتقالي</li>
           <li><b>الشكل ونوع الخط:</b> «شكل كلاسيكي»، «خط أميري»، «خط الرقعة»، «خط شهرزاد»… وبالفرنسية «police Lora»</li>
-          <li><b>أخرى:</b> «أضف التاريخ»، «تذييل: نص»، «عنوان فرعي: نص»، «احذف أرقام الصفحات»، «احذف الدعاء»، «حوّل اللائحة إلى جدول»، «رقّم اللائحة»</li>
+          <li><b>أخرى:</b> «أضف التاريخ»، «تذييل: نص»، «عنوان فرعي: نص»، «احذف أرقام الصفحات»، «حوّل اللائحة إلى جدول»، «رقّم اللائحة»</li>
           <li><b>بالدارجة أيضا:</b> «زيد فقرة تقول …»، «حيد الفقرة 2»، «بدل "كلمة" ب "كلمة"»، «دير العنوان فالوسط»، «شيل التاريخ»</li>
           <li><b>تراجع:</b> يلغي آخر تعديل ويشطب عليه في لائحة التعديلات.</li>
           <li>يمكنك طلب عدة تعديلات معا: «كبّر العنوان ولون أحمر وأضف التاريخ»</li>
@@ -22002,7 +22002,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <script>
 {
 const $=id=>document.getElementById(id);
-const RELEASE={"code":9,"name":"1.8","updateUrl":"https://yikra.github.io/nassiq/update.json","statsUrl":"https://nassiq.goatcounter.com","log":[{"code":9,"name":"1.8","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":8,"name":"1.7","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":7,"name":"1.6","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":6,"name":"1.5","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":5,"name":"1.4","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":4,"name":"1.3","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":3,"name":"1.2","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":2,"name":"1.1","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":1,"name":"1.0","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]}]};
+const RELEASE={"code":10,"name":"1.9","updateUrl":"https://yikra.github.io/nassiq/update.json","statsUrl":"https://nassiq.goatcounter.com","log":[{"code":10,"name":"1.9","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":9,"name":"1.8","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":8,"name":"1.7","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":7,"name":"1.6","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":6,"name":"1.5","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":5,"name":"1.4","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":4,"name":"1.3","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":3,"name":"1.2","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":2,"name":"1.1","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":1,"name":"1.0","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]}]};
 const ST={
   sea:{name:'بحري',accent:'#12484C',ar:'Cairo',fr:'Inter',wAr:'Arial',wFr:'Calibri',ta:'start'},
   classic:{name:'كلاسيكي',accent:'#1f3864',ar:'Amiri',fr:'Merriweather',wAr:'Times New Roman',wFr:'Georgia',ta:'center'},
@@ -22081,7 +22081,7 @@ function norm(m,p){
     titleAlign:m.titleAlign==='center'||m.titleAlign==='start'?m.titleAlign:'',
     titleSize:Math.min(2.2,Math.max(.6,+m.titleSize||1)),
     lh:Math.min(2.6,Math.max(1.2,+m.lh||1.7)),margin:Math.min(130,Math.max(36,+m.margin||72)),hSize:Math.min(1.8,Math.max(.8,+m.hSize||1)),
-    numH:!!m.numH,breakH:!!m.breakH,pnum:m.pnum!==false,font:ALLF.some(([f])=>f===m.font)?m.font:'',dua:m.dua!==false,accent:/^#[0-9a-f]{6}$/i.test(m.accent||'')?m.accent:'',
+    numH:!!m.numH,breakH:!!m.breakH,pnum:m.pnum!==false,font:ALLF.some(([f])=>f===m.font)?m.font:'',dua:false,accent:/^#[0-9a-f]{6}$/i.test(m.accent||'')?m.accent:'',
     blocks:(m.blocks||[]).filter(b=>b&&b.t),cover:null};
   if(m.cover&&typeof m.cover==='object'){const c={};for(const k of COVERK)c[k]=String(m.cover[k]??'').slice(0,200);c.kind=KINDS[c.kind]?c.kind:'';d.cover=c}
   return d;
@@ -22202,7 +22202,7 @@ $('make').addEventListener('click',()=>{
   else if(doc)snap('تحديث النص');
   const keepFont=doc&&doc.font&&(isAr(t)?AFONTS:LFONTS).some(([f])=>f===doc.font)?doc.font:'';
   const keepCover=doc&&doc.cover&&e&&first(e.src)===first(t)?doc.cover:null;
-  doc=norm({...parse(t),style,font:keepFont,dua:doc?doc.dua:true,cover:keepCover});
+  doc=norm({...parse(t),style,font:keepFont,dua:false,cover:keepCover});
   const e2=cur();if(e2)e2.src=t;
   show();go('doc');
   status('تم إنشاء الملف. يمكنك تحميله الآن.');
@@ -22443,7 +22443,7 @@ function runCommand(q){
     if(RX.footer.test(c)&&RX.remove.test(c)){doc.footer='';say('تم حذف التذييل','Footer removed');continue}
     if(RX.sub.test(c)&&RX.remove.test(c)){doc.subtitle='';say('تم حذف العنوان الفرعي','Subtitle removed');continue}
     // douaa line
-    if(/دعاء|دعائكم|douaa|dua\b/i.test(c)){doc.dua=!RX.remove.test(c);say(doc.dua?'تمت إضافة الدعاء أعلى الملف':'تم حذف الدعاء');continue}
+    if(/دعاء|دعائكم|douaa|dua\b/i.test(c)){doc.dua=false;say('الدعاء لا يظهر في ملفاتك، يبقى فقط داخل التطبيق');continue}
     // font by name
     const lc=c.toLowerCase(),fo=ALLF.find(([f,a])=>lc.includes(f.toLowerCase())||(a&&(c.includes(a)||c.includes(a.replace(/^ال/,'')))));
     if(fo){doc.font=fo[0];say('الخط: '+(fo[1]||fo[0]));continue}
