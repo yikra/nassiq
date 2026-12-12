@@ -1,12 +1,20 @@
 {
-  "code": 8,
-  "name": "1.7",
+  "code": 9,
+  "name": "1.8",
   "date": "2026-12-12",
-  "apk": "https://github.com/yikra/nassiq/releases/download/v1.7/Nassiq.apk",
+  "apk": "https://github.com/yikra/nassiq/releases/download/v1.8/Nassiq.apk",
   "notes": [
     "تحسينات في الأداء وإصلاح بعض الأخطاء."
   ],
   "log": [
+    {
+      "code": 9,
+      "name": "1.8",
+      "date": "2026-12-12",
+      "notes": [
+        "تحسينات في الأداء وإصلاح بعض الأخطاء."
+      ]
+    },
     {
       "code": 8,
       "name": "1.7",

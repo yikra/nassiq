@@ -1199,7 +1199,7 @@ main{padding:16px 16px 110px}
 .screen>h2{font-size:22px}
 .hint{margin:-4px 0 10px;color:var(--mute);font-size:15px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:12px}
+.tpls{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px}
 .tpls button{min-height:54px;font-size:15px;text-align:start;display:flex;align-items:center;gap:8px;border-radius:12px;font-weight:700}
 .tpls button span{font-size:22px}
 #src{min-height:260px}
@@ -22002,7 +22002,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <script>
 {
 const $=id=>document.getElementById(id);
-const RELEASE={"code":8,"name":"1.7","updateUrl":"https://yikra.github.io/nassiq/update.json","statsUrl":"https://nassiq.goatcounter.com","log":[{"code":8,"name":"1.7","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":7,"name":"1.6","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":6,"name":"1.5","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":5,"name":"1.4","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":4,"name":"1.3","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":3,"name":"1.2","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":2,"name":"1.1","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":1,"name":"1.0","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]}]};
+const RELEASE={"code":9,"name":"1.8","updateUrl":"https://yikra.github.io/nassiq/update.json","statsUrl":"https://nassiq.goatcounter.com","log":[{"code":9,"name":"1.8","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":8,"name":"1.7","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":7,"name":"1.6","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":6,"name":"1.5","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":5,"name":"1.4","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":4,"name":"1.3","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":3,"name":"1.2","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":2,"name":"1.1","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]},{"code":1,"name":"1.0","date":"2026-12-12","notes":["تحسينات في الأداء وإصلاح بعض الأخطاء."]}]};
 const ST={
   sea:{name:'بحري',accent:'#12484C',ar:'Cairo',fr:'Inter',wAr:'Arial',wFr:'Calibri',ta:'start'},
   classic:{name:'كلاسيكي',accent:'#1f3864',ar:'Amiri',fr:'Merriweather',wAr:'Times New Roman',wFr:'Georgia',ta:'center'},
@@ -22799,7 +22799,7 @@ $('about').addEventListener('toggle',()=>store.set('nq-about',$('about').open?'o
 
 /* ---------- ready templates ---------- */
 const TPL=[
-  {k:'bahth',ic:'📝',name:'بحث',cover:'bahth',text:`عنوان البحث
+  {k:'bahth',ic:'📝',name:'نموذج بحث جاهز',cover:'bahth',text:`عنوان البحث
 مقدمة
 اكتب هنا مقدمة بحثك، عرّف بالموضوع وبيّن أهميته، ثم اطرح الإشكالية التي سيجيب عنها البحث.
 المحور الأول
@@ -22810,20 +22810,7 @@ const TPL=[
 لخّص هنا أهم ما توصلت إليه في بحثك، وأجب عن الإشكالية التي طرحتها في المقدمة.
 المراجع
 - اسم الكتاب، اسم المؤلف، دار النشر، السنة.
-- اسم الموقع أو المقال، والرابط.`},
-  {k:'molakhas',ic:'📚',name:'ملخص درس',text:`عنوان الدرس
-تعريف
-اكتب هنا تعريف المفهوم الأساسي في الدرس بجملة واضحة وقصيرة يسهل حفظها.
-الأفكار الأساسية
-- الفكرة الأولى
-- الفكرة الثانية
-- الفكرة الثالثة
-مصطلحات مهمة
-المصطلح | معناه
-المصطلح الأول | شرح قصير له
-المصطلح الثاني | شرح قصير له
-خلاصة
-اكتب هنا في سطرين أهم ما يجب أن تتذكره من هذا الدرس قبل الامتحان.`}];
+- اسم الموقع أو المقال، والرابط.`}];
 let tplCover=null;
 $('tpls').innerHTML=TPL.map(t=>`<button data-t="${t.k}"><span aria-hidden="true">${t.ic}</span>${esc(t.name)}</button>`).join('');
 $('tpls').addEventListener('click',e=>{
